@@ -6,7 +6,7 @@ Lines marked (optional) can be deleted if you don't want them on the site.
 ## Basics
 
 * Name: \[Casey Segev]
-* One-line description: \[Stop motion animator based in Sderot, Israel]
+* One-line description: \[stop motion animator, sculptor, and maker]
 * Site address: \[https://caseysegev.github.io/portfolio/]
 * Page description for search engines (1 sentence): \[...]
 
@@ -40,7 +40,7 @@ best work first.
 
 ## About
 
-* Bio (3–5 sentences): \[...]
+* Bio (3–5 sentences): \[Stop motion animator specializing in character animation. Polymer clay sculptor, comfortable with all kinds of materials, and quick to learn new ones. Dragonframe user.]
 * Portrait file: images/portrait.jpg
 * Clients or skills (optional): \[comma-separated list]
 
