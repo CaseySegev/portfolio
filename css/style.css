@@ -1,15 +1,17 @@
 /* ---------- Colours (change these to restyle the whole site) ---------- */
 :root {
-  --bg: #fafaf8;
-  --bg-alt: #efeeea;
-  --text: #1c1c1c;
-  --text-soft: #4d4d4d;
-  --accent: #b3401f;       /* buttons and links */
-  --accent-hover: #8f3217;
+  /* Palette #74: Outer Space #2F393A, Eastern Blue #08A1B2, White #FEFEFE,
+     Juniper #668B8B, Summer Green #91C8B3, Star Dust #9BA2A3, Iron #D0D2D2, Coral #F36D41 */
+  --bg: #668b8b;           /* Juniper */
+  --bg-alt: #74b99f;       /* darker Summer Green */
+  --text: #0f1a1b;         /* very dark Outer Space (Outer Space itself is too light on Juniper) */
+  --text-soft: #14201f;
+  --accent: #081b1e;       /* buttons and links: near-black teal, readable on Juniper */
+  --accent-hover: #000000;
   --on-accent: #ffffff;
-  --placeholder: #d4d4d0;
-  --placeholder-text: #4d4d4d;
-  --line: #d9d8d3;
+  --placeholder: #d0d2d2;  /* Iron */
+  --placeholder-text: #14201f;
+  --line: #2f393a;         /* Outer Space */
   --header-h: 48px;
 }
 
