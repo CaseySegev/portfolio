@@ -1,3 +1,12 @@
+/* ---------- Font for titles (Erica One, SIL Open Font License, see fonts/OFL.txt) ---------- */
+@font-face {
+  font-family: "Erica One";
+  src: url("../fonts/EricaOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ---------- Colours (change these to restyle the whole site) ---------- */
 :root {
   /* Palette #74: Outer Space #2F393A, Eastern Blue #08A1B2, White #FEFEFE,
@@ -36,7 +45,11 @@ body {
 }
 
 img { max-width: 100%; height: auto; display: block; }
-h1, h2, h3 { line-height: 1.2; margin: 0 0 0.5rem; }
+h1, h2, h3 {
+  font-family: "Erica One", Georgia, serif;
+  font-weight: 400; /* Erica One only has one weight; this stops the browser faking bold */
+  line-height: 1.2; margin: 0 0 0.5rem;
+}
 h1 { font-size: 1.75rem; }
 h2 { font-size: 1.5rem; margin-bottom: 1rem; }
 h3 { font-size: 1.05rem; }
